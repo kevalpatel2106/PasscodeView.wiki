@@ -28,14 +28,14 @@ KeyNamesBuilder keyNamesBuilder = new KeyNamesBuilder(this)
      PinView pinView = (PinView) findViewById(R.id.pin_view);
 
      //Set the name of the keys based on your locale.
-     //OPTIONAL. If not passed key names will be displayed based on english locale.
-     pinView.setKeyNames(.build());
+     //OPTIONAL. If not passed key names will be displayed based on English locale.
+     pinView.setKeyNames(keyNamesBuilder);
 ```
-4. That's it! For more info you can see sample project which supports 4 different locales.
+4. That's it! For more info, you can see sample project which supports 4 different locales.
 ***
 
 ## Note:
-* By default each key name is set to English locale. So, it you don't set the name of any key `KeyNamesBuilder`, it will be displayed in English locale.
+* By default each key name is set to English locale. So, if you don't set the name of any key `KeyNamesBuilder`, it will be displayed in English locale.
 ***
 
 ## Screenshots : 
