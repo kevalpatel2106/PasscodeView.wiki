@@ -41,4 +41,4 @@ KeyNamesBuilder keyNamesBuilder = new KeyNamesBuilder(this)
 ## Screenshots : 
 |English|Hindi|
 |:---:|:---:|
-|![Locale ENG](/images/locale_en.png)|![Locale HN](/images/locale_hn.png)|
+|![Locale ENG](https://raw.githubusercontent.com/kevalpatel2106/PasscodeView/wiki/images/locale_en.png)|![Locale HN](https://raw.githubusercontent.com/kevalpatel2106/PasscodeView/wiki/images/locale_hn.png)|
