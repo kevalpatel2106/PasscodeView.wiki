@@ -2,7 +2,7 @@ PasscodeView supports different key shapes to match your application theme. Ther
 
 ### Features:
 - Easy to customize
-- Supports different locale. ([*Guide)](https://github.com/kevalpatel2106/PasscodeView/wiki/Add-localized-key-names))
+- Supports different locale. ([*Guide*](https://github.com/kevalpatel2106/PasscodeView/wiki/Add-localized-key-names))
 - An application can create its own key shape. 
 
 ### Screen shot: 
