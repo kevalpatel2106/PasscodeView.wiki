@@ -5,7 +5,7 @@ PasscodeView supports different key shapes to match your application theme. Ther
 - Supports different locale. ([*Guide*](https://github.com/kevalpatel2106/PasscodeView/wiki/Add-localized-key-names))
 - An application can create its own key shape. 
 
-# 1. How to use Round keys? 
+## 1. How to use Round keys? 
 ```java
 mPinView.setKey(new RoundKey.Builder(mPinView)
                 .setKeyPadding(R.dimen.key_padding)               //Padding arround the key. More padding means small key size.
@@ -16,7 +16,7 @@ mPinView.setKey(new RoundKey.Builder(mPinView)
                 .build());
 ```
 
-# 2. How to use Rectangle keys? 
+## 2. How to use Rectangle keys? 
 ```java
 mPinView.setKey(new RectKey.Builder(mPinView)
                 .setKeyPadding(R.dimen.key_padding)               //Padding arround the key. More padding means small key size.
@@ -27,7 +27,7 @@ mPinView.setKey(new RectKey.Builder(mPinView)
                 .build());
 ```
 
-# 3. How to use Square keys? 
+## 3. How to use Square keys? 
 ```java
 mPinView.setKey(new SquareKey.Builder(mPinView)
                 .setKeyPadding(R.dimen.key_padding)               //Padding arround the key. More padding means small key size.
@@ -37,6 +37,8 @@ mPinView.setKey(new SquareKey.Builder(mPinView)
                 .setKeyTextSize(R.dimen.key_text_size)            //Siz of the numbers in key
                 .build());
 ```
+
+***
 
 ### Screenshots of imbuilt shapes: 
 |Rectangle|Circle|Square|
