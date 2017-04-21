@@ -1,7 +1,11 @@
 - [**Home**](https://github.com/kevalpatel2106/PasscodeView/wiki)
 - [**Dependency**](https://github.com/kevalpatel2106/PasscodeView/wiki/Dependencies)
-- [**Indicators**](https://github.com/kevalpatel2106/PasscodeView/wiki/Indicators)
-- [**Keys**](https://github.com/kevalpatel2106/PasscodeView/wiki/Keys)
-  * [Diffrent key shapes](https://github.com/kevalpatel2106/PasscodeView/wiki/Diffrent-Key-Shapes)
-  * [Add localized key names](https://github.com/kevalpatel2106/PasscodeView/wiki/Add-localized-key-names)
+- **Pin Authenticaton**'
+  - How to use?
+  - [**Indicators**](https://github.com/kevalpatel2106/PasscodeView/wiki/Indicators)
+  - [**Keys**](https://github.com/kevalpatel2106/PasscodeView/wiki/Keys)
+    * [Diffrent key shapes](https://github.com/kevalpatel2106/PasscodeView/wiki/Diffrent-Key-Shapes)
+    * [Add localized key names](https://github.com/kevalpatel2106/PasscodeView/wiki/Add-localized-key-names)
+- **Pattern Authentication**
+  - How to use?
 - [**JavaDoc**](https://kevalpatel2106.github.io/PasscodeView/)
