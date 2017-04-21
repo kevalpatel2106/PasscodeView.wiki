@@ -1,6 +1,6 @@
 - [**Home**](https://github.com/kevalpatel2106/PasscodeView/wiki)
 - [**Dependency**](https://github.com/kevalpatel2106/PasscodeView/wiki/Dependencies)
-- **Pin Authenticaton**'
+- **Pin Authenticaton**
   - How to use?
   - [**Indicators**](https://github.com/kevalpatel2106/PasscodeView/wiki/Indicators)
   - [**Keys**](https://github.com/kevalpatel2106/PasscodeView/wiki/Keys)
