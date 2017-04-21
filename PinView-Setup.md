@@ -1,0 +1,1 @@
+- PinView provides application ability to authenticate it using PIN or fingerprint.
