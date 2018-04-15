@@ -28,9 +28,11 @@ PinView provides application ability to authenticate it using PIN or fingerprint
   }
   ```
 
-- ### Set the authenticator which will tell if your pin is correct or not. 
+- ### Set the authenticator
+  - Set the authenticator which will tell if your pattern is correct or not. 
   - The library provides inbuilt `PasscodeViewPinAuthenticator`. This authenticator will match the pin entered by the user with the correct PIN provided.
   - You can write your custom authenticator to customize the authentication logic.
+  - Here is the example with the inbuilt PIN authenticator. 
    ```java    
       //Set the authenticator.
       //REQUIRED
@@ -45,11 +47,30 @@ PinView provides application ability to authenticate it using PIN or fingerprint
     pinView.setPinLength(PinView.DYNAMIC_PIN_LENGTH);
   ```
 
+
+- ### Set the shape of the pin indicators you want to use. 
+  - There are two built-in key shapes. 
+    * Round indicator
+    * Dot indicator
+  - If you want to create custom indicator with the custom shape, see [How to create custom indicator?](https://github.com/kevalpatel2106/PasscodeView/wiki/Custom-indicator).
+  - You can learn more about other indicators from [here](https://github.com/kevalpatel2106/PasscodeView/wiki/Indicators).
+  - Here is the example of the round indicator. 
+  ```java            
+      //Build the desired indicator shape and pass the theme attributes.
+      //REQUIRED
+      pinView.setIndicator(new CircleIndicator.Builder(pinView)
+              .setIndicatorRadius(R.dimen.indicator_radius)
+              .setIndicatorFilledColorResource(R.color.colorAccent)
+              .setIndicatorStrokeColorResource(R.color.colorAccent)
+              .setIndicatorStrokeWidth(R.dimen.indicator_stroke_width));
+    ```
+
 - ### Set the shape of the key you want to use. 
-  - There are three built-in key shapes. You can also generate your own key by extending [`Key`](https://github.com/kevalpatel2106/PasscodeView/blob/master/passcodeview/src/main/java/com/kevalpatel/passcodeview/keys/Key.java) class.
+  - There are three built-in key shapes.
     * Round key
     * Rectangle key
     * Square key
+  - You can create your custom key using this guide. 👉 [Custom key wiki](https://github.com/kevalpatel2106/PasscodeView/wiki/Custom-key-shape)
   - Here is the example of the round keys.
   ```java
       //Build the desired key shape and pass the theme parameters.
@@ -62,22 +83,7 @@ PinView provides application ability to authenticate it using PIN or fingerprint
               .setKeyTextSize(R.dimen.key_text_size));
     ```
 
-- ### Set the shape of the pin indicators you want to use. 
-  - There are two built-in key shapes. 
-    * Round indicator
-    * Dot indicator
-  - Here is the example of the round indicator. You can learn more about other indicators from [here](https://github.com/kevalpatel2106/PasscodeView/wiki/Indicators).
-  ```java            
-      //Build the desired indicator shape and pass the theme attributes.
-      //REQUIRED
-      pinView.setIndicator(new CircleIndicator.Builder(pinView)
-              .setIndicatorRadius(R.dimen.indicator_radius)
-              .setIndicatorFilledColorResource(R.color.colorAccent)
-              .setIndicatorStrokeColorResource(R.color.colorAccent)
-              .setIndicatorStrokeWidth(R.dimen.indicator_stroke_width));
-    ```
-
-- ### Set key names.
+- ### Set key names (Optional).
   - Set the texts to display on different keys. This is an optional step. If you don't set the key names, by default `PINView` will display English locale digits.
   - If you want to learn more about key name localization visit [here](https://github.com/kevalpatel2106/PasscodeView/wiki/Add-localized-key-names).
   ```java
