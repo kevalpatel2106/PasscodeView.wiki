@@ -85,4 +85,4 @@ PatternView provides application ability to authenticate it using pattern or fin
   ```
 
 ## Screenshot:
-![Pattern view](images/pattern_unlock.gif)
+![Pattern view](/images/pattern_unlock.gif)
