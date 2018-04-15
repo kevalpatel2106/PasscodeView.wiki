@@ -1,4 +1,4 @@
-- PinView provides application ability to authenticate it using PIN or fingerprint.
+PinView provides application ability to authenticate it using PIN or fingerprint.
 
 - ### Add `PinView` in your layout file.
   ```java
