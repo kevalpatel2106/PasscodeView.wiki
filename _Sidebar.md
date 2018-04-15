@@ -10,7 +10,7 @@
   * [Custom key shape](https://github.com/kevalpatel2106/PasscodeView/wiki/Custom-key-shape)
 - [Authenticator](https://github.com/kevalpatel2106/PasscodeView/wiki/Authenticator)
   * [Inbuilt authenticator](https://github.com/kevalpatel2106/PasscodeView/wiki/Inbuilt-authenticator)
-  * [Custom authenticator] (https://github.com/kevalpatel2106/PasscodeView/wiki/Custom-authenticator)
+  * [Custom authenticator](https://github.com/kevalpatel2106/PasscodeView/wiki/Custom-authenticator)
 - Pin Authentication
   - [How to use?](https://github.com/kevalpatel2106/PasscodeView/wiki/PinView-Setup)
 - Pattern Authentication
