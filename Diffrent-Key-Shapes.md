@@ -12,8 +12,7 @@ mPinView.setKey(new RoundKey.Builder(mPinView)
                 .setKeyStrokeColorResource(R.color.colorAccent)   //Color of the stroke of round key
                 .setKeyStrokeWidth(R.dimen.key_stroke_width)      //Width of the stroke
                 .setKeyTextColorResource(R.color.colorAccent)     //Key text color.
-                .setKeyTextSize(R.dimen.key_text_size)            //Siz of the numbers in key
-                .build());
+                .setKeyTextSize(R.dimen.key_text_size))           //Size of the numbers in key
 ```
 
 ## 2. How to use Rectangle keys? 
@@ -23,8 +22,7 @@ mPinView.setKey(new RectKey.Builder(mPinView)
                 .setKeyStrokeColorResource(R.color.colorAccent)   //Color of the stroke of round key
                 .setKeyStrokeWidth(R.dimen.key_stroke_width)      //Width of the stroke
                 .setKeyTextColorResource(R.color.colorAccent)     //Key text color.
-                .setKeyTextSize(R.dimen.key_text_size)            //Siz of the numbers in key
-                .build());
+                .setKeyTextSize(R.dimen.key_text_size));          //Size of the numbers in key
 ```
 
 ## 3. How to use Square keys? 
@@ -34,8 +32,7 @@ mPinView.setKey(new SquareKey.Builder(mPinView)
                 .setKeyStrokeColorResource(R.color.colorAccent)   //Color of the stroke of round key
                 .setKeyStrokeWidth(R.dimen.key_stroke_width)      //Width of the stroke
                 .setKeyTextColorResource(R.color.colorAccent)     //Key text color.
-                .setKeyTextSize(R.dimen.key_text_size)            //Siz of the numbers in key
-                .build());
+                .setKeyTextSize(R.dimen.key_text_size));          //Size of the numbers in key
 ```
 
 ***
