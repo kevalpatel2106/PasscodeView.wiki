@@ -8,7 +8,7 @@
   * [Inbuilt key shapes](https://github.com/kevalpatel2106/PasscodeView/wiki/Diffrent-Key-Shapes)
   * [Add localized key names](https://github.com/kevalpatel2106/PasscodeView/wiki/Add-localized-key-names)
   * [Custom key shape](https://github.com/kevalpatel2106/PasscodeView/wiki/Custom-key-shape)
-- [Custom authenticator](https://github.com/kevalpatel2106/PasscodeView/wiki/Custom-authenticator)
+- [Authenticator](https://github.com/kevalpatel2106/PasscodeView/wiki/Authenticator)
 - Pin Authentication
   - [How to use?](https://github.com/kevalpatel2106/PasscodeView/wiki/PinView-Setup)
 - Pattern Authentication
