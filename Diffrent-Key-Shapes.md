@@ -40,7 +40,7 @@ mPinView.setKey(new SquareKey.Builder(mPinView)
 
 ***
 
-### Screenshots of imbuilt shapes: 
+### Screenshots of inbuilt keys: 
 |Rectangle|Circle|Square|
 |:---:|:---:|:---:|
 |[[images/rect_key.png]]|[[images/circle_key.png]]|[[images/square_key.png]]|
