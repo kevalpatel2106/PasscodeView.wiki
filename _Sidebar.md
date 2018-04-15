@@ -12,5 +12,5 @@
 - Pin Authentication
   - [How to use?](https://github.com/kevalpatel2106/PasscodeView/wiki/PinView-Setup)
 - Pattern Authentication
-  - How to use?
+  - [How to use?](https://github.com/kevalpatel2106/PasscodeView/wiki/PatternView-setup)
 - [**JavaDoc**](https://kevalpatel2106.github.io/PasscodeView/)
