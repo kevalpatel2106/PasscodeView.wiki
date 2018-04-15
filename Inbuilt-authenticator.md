@@ -1,0 +1,1 @@
+- PasscodeView provides two inbuilt authenticators. One for PIN authentication and another for pattern authentication.
