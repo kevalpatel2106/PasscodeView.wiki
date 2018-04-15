@@ -6,4 +6,4 @@
 
 |Static PIN length|Dynamic PIN length|
 |:---:|:---:|
-|![Static PIN length](/images/indicator-with-static-pin.gif)|![Dynamic PIN length](/images/indicator-with-dynamic-pin.gif)|
+|[[images/indicator-with-static-pin.gif]]|[[images/indicator-with-dynamic-pin.gif]]|
