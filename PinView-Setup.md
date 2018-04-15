@@ -117,4 +117,4 @@
 
 |Authentication Success|Authentication Fail|
 |:---:|:---:|
-|![Success](/images/pin_success.gif)|![Fail](/images/pin_failed.gif)|
+|[[images/pin_success.gif]]|[[images/pin_failed.gif]]|
