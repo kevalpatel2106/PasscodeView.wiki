@@ -111,4 +111,10 @@
                      //Do something if you want to handle unauthorized user.
                  }
              });
-  ```
+  ``
+
+## Screenshots:
+
+|Authentication Success|Authentication Fail|
+|:---:|:---:|
+|![Success](/images/pin_success.gif)|![Fail](/images/pin_failed.gif)|
