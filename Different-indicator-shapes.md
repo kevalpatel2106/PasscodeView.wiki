@@ -21,8 +21,8 @@
   - #### Screenshots:
 |Authentication Success|Authentication Fail|
 |:---:|:---:|
-|![Success](/images/indicator_dot_success.gif)|![Fail](/images/indicator_dot_fail.gif)|
-|![Success](/images/indicator_dot_success-1.gif)|![Fail](/images/indicator_dot_fail-1.gif)|
+|[[images/indicator_dot_success.gif]]|[[images/indicator_dot_fail.gif]]|
+|[[images/indicator_dot_success-1.gif]]|[[images/indicator_dot_fail-1.gif]]|
 
 - ## Circle indicator:
   - Prepare the indicator builder.
@@ -40,7 +40,7 @@
   - #### Screenshots:
 |Authentication Success|Authentication Fail|
 |:---:|:---:|
-|![Success](/images/circle_indicator_success.gif)|![Fail](/images/circle_indicator_fail.gif)|
+|[[images/circle_indicator_success.gif]]|[[images/circle_indicator_fail.gif]]|
 
 ***
 
