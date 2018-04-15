@@ -12,5 +12,5 @@
     * It provides the digits of the PIN. The authenticator will authenticate the user based on those digits.
 
 # Next:
-- [Inbuilt authenticators](https://github.com/kevalpatel2106/PasscodeView/wiki/Static-vs-Dynamic-PIN-indicators)
-- [Create custom authenticator](https://github.com/kevalpatel2106/PasscodeView/wiki/Custom-indicator)
+- [Inbuilt authenticators](https://github.com/kevalpatel2106/PasscodeView/wiki/Inbuilt-authenticator)
+- [Create custom authenticator](https://github.com/kevalpatel2106/PasscodeView/wiki/Custom-authenticator)
