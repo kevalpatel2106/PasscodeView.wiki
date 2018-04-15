@@ -8,9 +8,9 @@ Indicators have three states.
 
 ## Screenshots:
 
-|Static PIN length|Dynamic PIN length|
+|Authentication Success|Authentication Fail|
 |:---:|:---:|
-|[[images/indicator-with-static-pin.gif]]|[[images/indicator-with-dynamic-pin.gif]]|
+|[[images/circle_indicator_success.gif]]|[[images/circle_indicator_fail.gif]]|
 
 # Next:
 - [Static vs Dynamic PIN indicator](https://github.com/kevalpatel2106/PasscodeView/wiki/Static-vs-Dynamic-PIN-indicators)
